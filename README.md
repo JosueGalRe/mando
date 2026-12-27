@@ -17,8 +17,8 @@ Connect directly over your local network or Tailscale, or use your own relay. No
 
 [**Download Mando**](https://github.com/JosueGalRe/mando/releases/latest) · [Getting started](docs/getting-started.md) · [FAQ](docs/faq.md) · [Roadmap](ROADMAP.md)
 
-<a href="site/video/gossip.mp4"><img src="site/video/gossip.gif" alt="Demo: a phone notification appears on the Mac and is answered inline, then the Mac's cursor moves onto the phone and turns on a setting" width="720"></a>
-<br><sub>Watch with sound: <a href="site/video/gossip.mp4">gossip.mp4</a></sub>
+<a href="site/video/mando.mp4"><img src="site/video/mando.gif" alt="Demo: your Android phone appears in the Mac notch via Droppy, a message is answered inline, then the Mac's cursor moves onto Android and toggles a setting" width="720"></a>
+<br><sub>Watch with sound: <a href="site/video/mando.mp4">mando.mp4</a></sub>
 
 </div>
 
