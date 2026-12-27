@@ -142,7 +142,7 @@ Then set up [**Shizuku**](docs/setup-shizuku.md) on the Android device (heavily 
 
 > [!IMPORTANT]
 > Keep every device on the **same version**. Update the Mac app and all your Android devices together.
-> Self-hosted-only relay support starts **after v2.6**. With relay enabled, v2.6 still checks the upstream directory even if you set a custom server.
+> Self-hosted-only relay support starts in **v2.7**. With relay enabled, v2.6 still checks the upstream directory even if you set a custom server.
 
 ## How it works
 

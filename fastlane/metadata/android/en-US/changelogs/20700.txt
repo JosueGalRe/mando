@@ -1,0 +1,1 @@
+Share precise GPS location with a paired Mac, keep Bluetooth beacons steady while sleeping for reliable Lock on Leave, and release Mac media controls when phone playback pauses. Relay now requires your own server address, manual fallback addresses live under Advanced, and self-replies match their chat notifications.
